@@ -24,8 +24,9 @@ import pypto
 import torch
 import torch_npu
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'deepseek_v32_exp'))
-from utils.compare import compare
+_REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..', '..', '..'))
+sys.path.insert(0, os.path.join(_REPO_ROOT, 'tests', 'ops', 'tensor'))
+from common_utils import compare
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 

@@ -353,7 +353,7 @@ out[2i+1] = x[2i]
 - PyPTO: 华为昇腾 AI 处理器自定义算子开发框架
 - PyTorch: 用于 Golden 实现和数据生成
 - torch_npu: NPU 设备支持
-- utils.compare: 精度对比工具（位于 `deepseek_v32_exp/utils/compare`）
+- common_utils.compare: 精度对比工具（位于 `tests/ops/tensor/common_utils/compare.py`）
 
 ## 平台支持
 

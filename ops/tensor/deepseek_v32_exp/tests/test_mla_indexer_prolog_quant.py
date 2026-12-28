@@ -958,7 +958,7 @@ def do_test(case_name, params, mla_epsilon_cq, mla_epsilon_ckv, mla_cache_mode, 
         outputs["weights"]
     ]
 
-    import deepseek_v32_exp.mla_indexer_prolog_quant_impl as mla_lp_quant
+    import deepseek_v32_exp.op_kernel.mla_indexer_prolog_quant_impl as mla_lp_quant
     if is_prefill:
         fun = mla_lp_quant.mla_indexer_prolog_quant_p
     else:
@@ -1029,7 +1029,7 @@ def test_b_4_s1_2_tilebs_8_d():
     mla_cache_mode = 'PA_BSND'
     mla_epsilon_cq = 1e-5
     mla_epsilon_ckv = 1e-5
-    import deepseek_v32_exp.lightning_indexer_prolog_quant_impl as ip
+    import deepseek_v32_exp.op_kernel.lightning_indexer_prolog_quant_impl as ip
     ip_attrs = ip.IndexerPrologQuantAttr(eps=1e-6, layerout_query='TND', layerout_key='PA_BSND')
     ip_configs = ip.IndexerPrologQuantConfigs(
         q_linear=[16, 16, 256, 256, 128, 128], q_hd=[64, 64, 128, 128, 128, 128],
@@ -1062,7 +1062,7 @@ def test_t_32_tilebs_16_p():
     mla_cache_mode = 'PA_BSND'
     mla_epsilon_cq = 1e-5
     mla_epsilon_ckv = 1e-5
-    import deepseek_v32_exp.lightning_indexer_prolog_quant_impl as ip
+    import deepseek_v32_exp.op_kernel.lightning_indexer_prolog_quant_impl as ip
     ip_attrs = ip.IndexerPrologQuantAttr(eps=1e-6, layerout_query='TND', layerout_key='PA_BSND')
     ip_configs = ip.IndexerPrologQuantConfigs(
         q_linear=[16, 16, 512, 512, 128, 128], q_hd=[32, 32, 128, 128, 128, 128],
@@ -1095,7 +1095,7 @@ def test_t_512_tilebs_128_p():
     mla_cache_mode = 'PA_BSND'
     mla_epsilon_cq = 1e-5
     mla_epsilon_ckv = 1e-5
-    import deepseek_v32_exp.lightning_indexer_prolog_quant_impl as ip
+    import deepseek_v32_exp.op_kernel.lightning_indexer_prolog_quant_impl as ip
     ip_attrs = ip.IndexerPrologQuantAttr(eps=1e-6, layerout_query='TND', layerout_key='PA_BSND')
     ip_configs = ip.IndexerPrologQuantConfigs(
         q_linear=[128, 128, 256, 256, 256, 256], q_hd=[128, 128, 64, 64, 128, 128],
