@@ -92,9 +92,9 @@ ops/<...>/<op>/tests/
 ### 2.5. 一键 stest
 
 ```bash
-python3 build_ci.py --ops mega_mhc --stest
-python3 build_ci.py --pkg-type run --ops mega_mhc --stest
-python3 build_ci.py --pkg-type run --ops mega_mhc --stest --stest-pkg /path/to/package.run
+python3 build_ci.py --ops mega_mhc_pypto --stest
+python3 build_ci.py --pkg-type run --ops mega_mhc_pypto --stest
+python3 build_ci.py --pkg-type run --ops mega_mhc_pypto --stest --stest-pkg /path/to/package.run
 ```
 
 `--stest-mode` 支持 `auto`、`jit`、`torch` 和 `aclnn`。测试产物目录见[构建设计](build-design.md)。

@@ -251,7 +251,7 @@ pypto-gym/
 | 所属模型 | 算子 | 说明 |
 |---------|------|------|
 | `pro/deepseek_v4/` | mixed_quant_sparse_flash_mla | DeepSeek V4 Mixed Quant Sparse Flash MLA（`quant_mode=1`），单个 PyPTO-Pro MIX kernel，JIT 直调 |
-| `pro/deepseek_v4_1/` | atten_epilogue, attn_prologue, compressor_v2, engram_gate, engram_gate_bwd, engram_hash, indexer_prologue_k, indexer_prologue_qw, kv_compress_epilog_v2, mega_mhc, mhc_post_fwd, mhc_pre_fuse, mixed_quant_sparse_flash_mla, mixed_quant_sparse_flash_mla_metadata, quant_lightning_indexer, quant_sparse_lightning_indexer | DeepSeek V4.1 IFA Pro 算子（JIT 直调 + ACLNN 双路由交付形态） |
+| `pro/deepseek_v4_1/` | atten_epilogue, attn_prologue_pypto, compressor_v2, engram_gate, engram_gate_bwd, engram_hash, indexer_prologue_k, indexer_prologue_qw, kv_compress_epilog_v2, mega_mhc_pypto, mhc_post_fwd, mhc_pre_fuse, mixed_quant_sparse_flash_mla, mixed_quant_sparse_flash_mla_metadata, quant_lightning_indexer, quant_sparse_lightning_indexer | DeepSeek V4.1 IFA Pro 算子（JIT 直调 + ACLNN 双路由交付形态） |
 | `pro/kimi_k3/` | block_attn_res_update_rms_norm, commit_recurrent_kda_replayssm, flash_kda_cp_preprocess, fused_recurrent_kda_replayssm, fused_recurrent_kda_snapshot, kda_cp_main, mega_recurrent_kda, mega_recurrent_kda_replayssm, quant_mla_prolog | Kimi K3 KDA / MLA 系列：CP 预处理、状态递推、replay/snapshot、整层融合等 |
 | [`pro/minimax_m4/`](ops/pro/minimax_m4/index_score_topk/README.md) | index_score_topk | MiniMax M4 稀疏注意力索引打分与选块（PyPTO-Pro JIT） |
 | `pro/ling_3_1_flash/` | flash_kda, fused_recurrent_kda, mla_prolog_v3 | Ling 3.1 Flash KDA 预编译单 kernel（ACLNN 交付）与 MLA Prolog V3（PyPTO JIT） |

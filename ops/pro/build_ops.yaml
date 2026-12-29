@@ -7,17 +7,18 @@
 # See LICENSE in the root of the software repository for the full text of the License.
 # -----------------------------------------------------------------------------------------------------------
 # .run ALL build manifest; paths are relative to ops/pro.
-# Comment out an entry to exclude it, e.g. # - deepseek_v4_1/mega_mhc
+# Comment out an entry to exclude it, e.g. # - deepseek_v4_1/mega_mhc_pypto
 # Explicit --ops op_a,op_b still selects operator directory names.
 
 - deepseek_v4_1/atten_epilogue
+- deepseek_v4_1/attn_prologue_pypto
 # - deepseek_v4_1/compressor_v2
 - deepseek_v4_1/engram_gate
 # engram_gate_bwd: grad_weight 精度阈值边缘超限(atol 1.538e-05 vs 1.526e-05, jit 同现), 修复后恢复
 # - deepseek_v4_1/engram_gate_bwd
 - deepseek_v4_1/indexer_prologue_qw
 # - deepseek_v4_1/kv_compress_epilog_v2
-- deepseek_v4_1/mega_mhc
+- deepseek_v4_1/mega_mhc_pypto
 - deepseek_v4_1/mhc_post_fwd
 - deepseek_v4_1/mhc_pre_fuse
 #- deepseek_v4_1/mixed_quant_sparse_flash_mla

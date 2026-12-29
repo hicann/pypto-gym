@@ -1,0 +1,1014 @@
+{
+  "status": "installed binary validated; first-call <=15us target remains unmet",
+  "candidate": "generic HC group8/16 selected by RMS row capacity; shorter ordinary RMS FP32 reduction; canonical quant math retained; binary PTO tile lowering aligned with JIT",
+  "shapes": [
+    [
+      80,
+      5120
+    ],
+    [
+      96,
+      5120
+    ],
+    [
+      100,
+      5120
+    ],
+    [
+      120,
+      5120
+    ],
+    [
+      144,
+      5120
+    ]
+  ],
+  "cann_env": "/home/llf/cann_install/cann/set_env.sh",
+  "MegaMhcKey": "JIT/binary AST identical",
+  "mega_mhc_kernel": "JIT/binary AST identical",
+  "select_config": "JIT/binary AST identical",
+  "source_installed_match": true,
+  "staged_installed_match": true,
+  "source_sha256": {
+    "mega_mhc.py": "e8a81bce101a88595fbd95ff3cab956d182877b4c8eca656b4e4b7bc52fb3c14",
+    "mega_mhc_common.py": "05865ae6bfd42878049c2c16617512f95628d8497b7aa2b481aad5898c6dc1cd"
+  },
+  "binary": {
+    "path": "/home/llf/cann_install/cann-9.3.0/opp/vendors/pypto_gym/op_impl/ai_core/tbe/kernel/ascend950/mega_mhc/MegaMhc_6cf87747594c2b92f2c974f1e1aa50d2.o",
+    "sha256": "0abf03dc40094495743f003002653c22b68fcb8a9025b26fc033e9d85669c679",
+    "tiling_keys": [
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      22,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      54
+    ],
+    "core_type": "MIX",
+    "opParaSize": 80
+  },
+  "package": {
+    "path": "/home/llf/tmp/pypto-gym/build_out/run/ascend950/cann-950-pypto_gym_9.2.0_linux-x86_64.run",
+    "sha256": "d089635a37dedf9ed755014b89209bdb8470e3771ed0f7933b360b4824c314bd",
+    "size": 958850
+  },
+  "validation": {
+    "installed_tests": "80 passed",
+    "tests_log": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_binary_tests.log",
+    "jit_canaries": "16 shape/seed cases x both modes passed",
+    "canary_log": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/canary_adaptive_hc16_plain.log",
+    "independent_process_first_calls": "ten cases pass first/last accuracy; quant payload/scale byte exact; inputs unchanged",
+    "no_runtime_jit_import": true,
+    "installed_files_unchanged": true,
+    "no_other_job_interruption_in_capture": true
+  },
+  "performance": {
+    "t80_q0": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 80,
+      "quant": 0,
+      "first_call_us": 15.379,
+      "steady_mean_us": 13.669974999999999,
+      "steady_min_us": 12.69,
+      "steady_max_us": 14.391,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.3855438232421875e-05,
+          "max_tolerance_fraction": 0.03464174270629883
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.952052116394043e-05,
+          "max_tolerance_fraction": 0.09871615469455719
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.00390625,
+          "max_tolerance_fraction": 0.7448456883430481
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 5.125999450683594e-06,
+          "max_tolerance_fraction": 0.009372604079544544
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.3855438232421875e-05,
+          "max_tolerance_fraction": 0.03464174270629883
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.952052116394043e-05,
+          "max_tolerance_fraction": 0.09871615469455719
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.00390625,
+          "max_tolerance_fraction": 0.7448456883430481
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 5.125999450683594e-06,
+          "max_tolerance_fraction": 0.009372604079544544
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t80_q0/aa_459805_20261112230303372_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 459805
+    },
+    "t80_q1": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 80,
+      "quant": 1,
+      "first_call_us": 16.894,
+      "steady_mean_us": 14.56165,
+      "steady_min_us": 13.619,
+      "steady_max_us": 15.721,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.3855438232421875e-05,
+          "max_tolerance_fraction": 0.03464174270629883
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.952052116394043e-05,
+          "max_tolerance_fraction": 0.09871615469455719
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 5.125999450683594e-06,
+          "max_tolerance_fraction": 0.009372604079544544
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.3855438232421875e-05,
+          "max_tolerance_fraction": 0.03464174270629883
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.952052116394043e-05,
+          "max_tolerance_fraction": 0.09871615469455719
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 5.125999450683594e-06,
+          "max_tolerance_fraction": 0.009372604079544544
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t80_q1/aa_462573_20261112230320955_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 462573
+    },
+    "t96_q0": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 96,
+      "quant": 0,
+      "first_call_us": 16.455,
+      "steady_mean_us": 14.3686,
+      "steady_min_us": 13.535,
+      "steady_max_us": 15.285,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.6689300537109375e-05,
+          "max_tolerance_fraction": 0.01652735471725464
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.6524066925048828e-05,
+          "max_tolerance_fraction": 0.11605606973171234
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.015625,
+          "max_tolerance_fraction": 0.719093382358551
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.8848648071289062e-05,
+          "max_tolerance_fraction": 0.05190808326005936
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.6689300537109375e-05,
+          "max_tolerance_fraction": 0.01652735471725464
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.6524066925048828e-05,
+          "max_tolerance_fraction": 0.11605606973171234
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.015625,
+          "max_tolerance_fraction": 0.719093382358551
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.8848648071289062e-05,
+          "max_tolerance_fraction": 0.05190808326005936
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t96_q0/aa_427190_20261112225324959_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 427190
+    },
+    "t96_q1": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 96,
+      "quant": 1,
+      "first_call_us": 17.668,
+      "steady_mean_us": 15.4123,
+      "steady_min_us": 14.708,
+      "steady_max_us": 15.944,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.6689300537109375e-05,
+          "max_tolerance_fraction": 0.01652735471725464
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.6524066925048828e-05,
+          "max_tolerance_fraction": 0.11605606973171234
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.8848648071289062e-05,
+          "max_tolerance_fraction": 0.05190808326005936
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.6689300537109375e-05,
+          "max_tolerance_fraction": 0.01652735471725464
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.6524066925048828e-05,
+          "max_tolerance_fraction": 0.11605606973171234
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.8848648071289062e-05,
+          "max_tolerance_fraction": 0.05190808326005936
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t96_q1/aa_425633_20261112225307719_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 425633
+    },
+    "t100_q0": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 100,
+      "quant": 0,
+      "first_call_us": 17.488,
+      "steady_mean_us": 15.35485,
+      "steady_min_us": 14.532,
+      "steady_max_us": 16.212,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 8.851289749145508e-05,
+          "max_tolerance_fraction": 0.10081803798675537
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.5676021575927734e-05,
+          "max_tolerance_fraction": 0.0702010840177536
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.00390625,
+          "max_tolerance_fraction": 0.4011939764022827
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.2782554626464844e-06,
+          "max_tolerance_fraction": 0.006412486545741558
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 8.851289749145508e-05,
+          "max_tolerance_fraction": 0.10081803798675537
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.5676021575927734e-05,
+          "max_tolerance_fraction": 0.0702010840177536
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.00390625,
+          "max_tolerance_fraction": 0.4011939764022827
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.2782554626464844e-06,
+          "max_tolerance_fraction": 0.006412486545741558
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t100_q0/aa_464311_20261112230339595_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 464311
+    },
+    "t100_q1": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 100,
+      "quant": 1,
+      "first_call_us": 19.894,
+      "steady_mean_us": 17.3074,
+      "steady_min_us": 16.61,
+      "steady_max_us": 17.969,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 8.851289749145508e-05,
+          "max_tolerance_fraction": 0.10081803798675537
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.5676021575927734e-05,
+          "max_tolerance_fraction": 0.0702010840177536
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.2782554626464844e-06,
+          "max_tolerance_fraction": 0.006412486545741558
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 8.851289749145508e-05,
+          "max_tolerance_fraction": 0.10081803798675537
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.5676021575927734e-05,
+          "max_tolerance_fraction": 0.0702010840177536
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.2782554626464844e-06,
+          "max_tolerance_fraction": 0.006412486545741558
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t100_q1/aa_465739_20261112230356994_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 465739
+    },
+    "t120_q0": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 120,
+      "quant": 0,
+      "first_call_us": 19.508,
+      "steady_mean_us": 17.29035,
+      "steady_min_us": 16.479,
+      "steady_max_us": 17.884,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 4.565715789794922e-05,
+          "max_tolerance_fraction": 0.05166151374578476
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9803643226623535e-05,
+          "max_tolerance_fraction": 0.08497367799282074
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0078125,
+          "max_tolerance_fraction": 0.39350247383117676
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.0176172256469727e-05,
+          "max_tolerance_fraction": 0.041940879076719284
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 4.565715789794922e-05,
+          "max_tolerance_fraction": 0.05166151374578476
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9803643226623535e-05,
+          "max_tolerance_fraction": 0.08497367799282074
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0078125,
+          "max_tolerance_fraction": 0.39350247383117676
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.0176172256469727e-05,
+          "max_tolerance_fraction": 0.041940879076719284
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t120_q0/aa_466522_20261112230415310_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 466522
+    },
+    "t120_q1": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 120,
+      "quant": 1,
+      "first_call_us": 21.526,
+      "steady_mean_us": 19.22045,
+      "steady_min_us": 17.906,
+      "steady_max_us": 20.128,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 4.565715789794922e-05,
+          "max_tolerance_fraction": 0.05166151374578476
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9803643226623535e-05,
+          "max_tolerance_fraction": 0.08497367799282074
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.0176172256469727e-05,
+          "max_tolerance_fraction": 0.041940879076719284
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 4.565715789794922e-05,
+          "max_tolerance_fraction": 0.05166151374578476
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9803643226623535e-05,
+          "max_tolerance_fraction": 0.08497367799282074
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 2.0176172256469727e-05,
+          "max_tolerance_fraction": 0.041940879076719284
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t120_q1/aa_467172_20261112230433375_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 467172
+    },
+    "t144_q0": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 144,
+      "quant": 0,
+      "first_call_us": 21.027,
+      "steady_mean_us": 18.941225,
+      "steady_min_us": 18.153,
+      "steady_max_us": 19.874,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 7.450580596923828e-05,
+          "max_tolerance_fraction": 0.07103270292282104
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9490718841552734e-05,
+          "max_tolerance_fraction": 0.07687228918075562
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0078125,
+          "max_tolerance_fraction": 0.7016953229904175
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.7729740142822266e-05,
+          "max_tolerance_fraction": 0.07300706207752228
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 7.450580596923828e-05,
+          "max_tolerance_fraction": 0.07103270292282104
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9490718841552734e-05,
+          "max_tolerance_fraction": 0.07687228918075562
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0078125,
+          "max_tolerance_fraction": 0.7016953229904175
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.7729740142822266e-05,
+          "max_tolerance_fraction": 0.07300706207752228
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t144_q0/aa_468099_20261112230451200_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 468099
+    },
+    "t144_q1": {
+      "trial": "base",
+      "binary": true,
+      "tokens": 144,
+      "quant": 1,
+      "first_call_us": 22.883,
+      "steady_mean_us": 21.029575,
+      "steady_min_us": 20.2,
+      "steady_max_us": 21.832,
+      "steady_samples": 40,
+      "max_mix_cores": 28,
+      "prefill_MiB": 256,
+      "no_prior_fused_launch": true,
+      "first_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 7.450580596923828e-05,
+          "max_tolerance_fraction": 0.07103270292282104
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9490718841552734e-05,
+          "max_tolerance_fraction": 0.07687228918075562
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.7729740142822266e-05,
+          "max_tolerance_fraction": 0.07300706207752228
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "last_accuracy": {
+        "new_residual": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_post_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 7.450580596923828e-05,
+          "max_tolerance_fraction": 0.07103270292282104
+        },
+        "new_comb_res_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 1.9490718841552734e-05,
+          "max_tolerance_fraction": 0.07687228918075562
+        },
+        "y_bf16": {
+          "atol": 1e-05,
+          "rtol": 0.01,
+          "max_abs": 0.0,
+          "max_tolerance_fraction": 0.0
+        },
+        "new_prev_mix": {
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "max_abs": 3.7729740142822266e-05,
+          "max_tolerance_fraction": 0.07300706207752228
+        },
+        "y_quant": {
+          "exact": true
+        },
+        "y_scale": {
+          "exact": true
+        }
+      },
+      "csv": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pto_flags_installed_first_t144_q1/aa_469187_20261112230508317_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+      "pid": 469187
+    }
+  },
+  "acceptance": "first fused kernel device Task Duration in a fresh process, only Torch Add/Mul/Add256MiB before; target<=15us",
+  "target_met": false,
+  "measurement": {
+    "physical_device": 1,
+    "max_mix_cores": 28,
+    "actual_mix_cores": 27,
+    "max_vector": 56,
+    "actual_vector": 54,
+    "prefill_buffer_MiB": 256,
+    "prefill_ops": [
+      "add",
+      "mul",
+      "add"
+    ],
+    "before_every_fused_call": true,
+    "first_call": "new process, first fused kernel device Task Duration; no prior fused launch",
+    "first_call_collector": "Torch NPU Profiler Level1",
+    "subsequent_stats": "exclude first5 launches, then40 samples; not acceptance metric"
+  },
+  "previous_installed_version": {
+    "commit": "956b3d8e",
+    "binary_sha256": "02ba743f21215982988156a871f3779100b389c53808e5436d454e51486bcabf",
+    "first_call_t96_us": {
+      "ordinary": 19.266,
+      "quant": 20.792
+    },
+    "performance": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/installed_first_v2_t96_q1/summary.json"
+  },
+  "notes": [
+    "No T96-specific entry or T-dependent tiling-key dispatch.",
+    "New tiling key only specializes quant_mode; output ABI and tiling struct stay unchanged.",
+    "Global SET on MTE3 plus WAIT on MTE2 preserves Q/U visibility and cross-round reuse; avoids blocking unrelated pipes.",
+    "All20 default Sinkhorn iterations and quant work remain inside each call.",
+    "The local performance.csv is excluded from git."
+  ],
+  "previous_version": {
+    "commit": "cd1647c9",
+    "binary_sha256": "05e9a211ae81cbbb52f69ef7eea906acdc83ad304ca19516282b29242746d5ff",
+    "t96_first_us": {
+      "0": 16.969,
+      "1": 17.876
+    }
+  },
+  "previous_version_pmu_quant": "/home/llf/tmp/pypto-gym/tmp/mega_mhc_binary_opt_20261111/pair_pmu_q1",
+  "compiler_options": [
+    "--cce-auto-sync=off",
+    "--enable-pto-tile-fusion",
+    "--cce-disable-kernel-global-attr-check",
+    "-mllvm -tile-fusion-skip-reduceop-fusion=true",
+    "-mllvm -tile-fusion-skip-legality-check=false"
+  ],
+  "ab_first_call_us": {
+    "hc16_plain": {
+      "0": [
+        16.932,
+        16.239,
+        16.379
+      ],
+      "1": [
+        17.714,
+        17.74,
+        17.649
+      ]
+    },
+    "pto_flags": {
+      "0": [
+        16.821,
+        16.597,
+        16.62
+      ],
+      "1": [
+        17.564,
+        17.322,
+        17.443
+      ]
+    }
+  }
+}
